@@ -466,8 +466,8 @@ body,
   align-items: center;
   justify-content: space-between;
   padding: 4px 12px;
-  background: var(--theme-accent, #D97706);
-  color: #fff;
+  background: var(--theme-accent, #F08C0A);
+  color: var(--theme-accent-text, #1C1917);
   font-size: var(--oa-size-body);
   gap: 8px;
 }

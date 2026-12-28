@@ -23,14 +23,14 @@
 .insights-header h2 {
   margin: 0;
   font: 600 14px/1 "Inter", system-ui, sans-serif;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   white-space: nowrap;
 }
 .insights-meta {
   font: 400 11px/1.4 "JetBrains Mono", monospace;
   color: var(--theme-text-secondary);
 }
-.insights-meta strong.ok  { color: var(--theme-accent); font-weight: 600; }
+.insights-meta strong.ok  { color: var(--theme-accent-tint, var(--theme-accent)); font-weight: 600; }
 .insights-meta strong.bad { color: var(--theme-danger-color); font-weight: 600; }
 
 /* ── Dashboard-grid ──────────────────────────────────────────────── */
@@ -67,7 +67,7 @@
 .insights-pane-head h3 {
   margin: 0;
   font: 600 11px/1 "Inter", system-ui, sans-serif;
-  color: var(--theme-accent-tint, var(--theme-accent));
+  color: var(--theme-accent-tint);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   white-space: nowrap;
@@ -129,7 +129,7 @@
 .insights-beam-btn .beam-title {
   font: 600 12px/1.2 "Inter", system-ui, sans-serif;
 }
-.insights-beam-btn.active .beam-title { color: var(--theme-accent); }
+.insights-beam-btn.active .beam-title { color: var(--theme-accent-tint, var(--theme-accent)); }
 .insights-beam-btn .beam-nodes {
   font: 400 10.5px/1.2 "JetBrains Mono", monospace;
   color: var(--theme-text-secondary);
@@ -160,7 +160,7 @@
   border-radius: 2px;
   color: var(--theme-text);
 }
-.insights-formulas code { color: var(--theme-accent); }
+.insights-formulas code { color: var(--theme-accent-tint, var(--theme-accent)); }
 
 .insights-empty {
   padding: 18px 12px;
@@ -195,7 +195,7 @@
   top: 0;
   z-index: 2;
   background: var(--theme-bg);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font-weight: 600;
   text-align: center;
 }
@@ -204,7 +204,7 @@
   left: 0;
   z-index: 1;
   background: var(--theme-bg);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font-weight: 600;
   text-align: left;
 }
@@ -226,7 +226,7 @@
 /* Gehighlighte rij/kolom-labels (gelaagde gradient houdt sticky-bg dekkend) */
 .insights-matrix th.hl-head {
   background: linear-gradient(var(--theme-accent-soft), var(--theme-accent-soft)), var(--theme-bg);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font-weight: 700;
 }
 .insights-truncated {
@@ -259,11 +259,11 @@
   top: 0;
   z-index: 1;
   background: var(--theme-bg-lighter);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font-weight: 600;
 }
 .insights-doftable tr.constrained td { background: rgba(220, 38, 38, 0.06); }
-.insights-doftable tr.spring      td { background: rgba(245, 158, 11, 0.06); }
+.insights-doftable tr.spring      td { background: rgba(255, 159, 28, 0.06); }
 /* Knopen van de geselecteerde staaf lichten op */
 .insights-doftable tr.hl td {
   background: var(--theme-accent-soft);
@@ -278,7 +278,7 @@
   font: 500 10px/1.6 "Inter", system-ui, sans-serif;
 }
 .dof-badge.rigid  { background: rgba(220, 38, 38, 0.12); color: var(--theme-danger-color); }
-.dof-badge.spring { background: rgba(245, 158, 11, 0.15); color: #B45309; }
+.dof-badge.spring { background: rgba(255, 159, 28, 0.15); color: #B45309; }
 .dof-badge.free   { color: var(--theme-text-faint); }
 
 /* ── Onderste strip: logboek + fouten ────────────────────────────── */
@@ -305,9 +305,9 @@
   align-items: center;
   gap: 6px;
 }
-.insights-bottom-toggle:hover { color: var(--theme-accent); background: var(--theme-hover); }
+.insights-bottom-toggle:hover { color: var(--theme-accent-tint, var(--theme-accent)); background: var(--theme-hover); }
 .insights-bottom-toggle.active {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   background: var(--theme-accent-soft);
 }
 .insights-err-dot {

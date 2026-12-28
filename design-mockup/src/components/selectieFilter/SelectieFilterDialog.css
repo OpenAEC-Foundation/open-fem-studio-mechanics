@@ -64,7 +64,7 @@
 }
 .selectiefilter-keuze:hover { border-color: var(--theme-accent); }
 .selectiefilter-keuze.aan { border-color: var(--theme-accent); }
-.selectiefilter-keuze.aan .selectiefilter-label { color: var(--theme-accent); font-weight: 600; }
+.selectiefilter-keuze.aan .selectiefilter-label { color: var(--theme-accent-tint, var(--theme-accent)); font-weight: 600; }
 .selectiefilter-keuze input { margin: 0; accent-color: var(--theme-accent); }
 .selectiefilter-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .selectiefilter-aantal {
@@ -107,7 +107,7 @@
   align-self: center;
   font-size: 16px;
   font-variant-numeric: tabular-nums;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 .selectiefilter-telling li.nul strong { color: var(--theme-text-muted); }
 .selectiefilter-van { color: var(--theme-text-muted); font-size: 10px; }

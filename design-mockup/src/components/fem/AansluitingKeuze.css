@@ -32,6 +32,6 @@
 }
 .aansluiting-knop:hover { border-color: var(--theme-accent); }
 .aansluiting-knop:focus-visible { outline: 2px solid var(--theme-accent); outline-offset: 1px; }
-.aansluiting-knop.actief { background: var(--theme-accent); border-color: var(--theme-accent); color: #fff; }
+.aansluiting-knop.actief { background: var(--theme-accent); border-color: var(--theme-accent); color: var(--theme-accent-text, #1C1917); }
 .aansluiting-anders { color: var(--theme-text-secondary); }
 .aansluiting-anders.actief { background: var(--theme-bg-lighter); color: var(--theme-text); border-color: var(--theme-accent); }

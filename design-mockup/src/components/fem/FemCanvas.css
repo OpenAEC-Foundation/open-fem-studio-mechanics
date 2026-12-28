@@ -21,8 +21,8 @@
 
 /* Grid layer */
 .fem-grid-layer { pointer-events: none; }
-.fem-grid-minor { stroke: rgba(217, 119, 6, 0.08); stroke-width: 0.5; }
-.fem-grid-major { stroke: rgba(217, 119, 6, 0.18); stroke-width: 1; }
+.fem-grid-minor { stroke: rgba(180, 83, 9, 0.08); stroke-width: 0.5; }
+.fem-grid-major { stroke: rgba(180, 83, 9, 0.18); stroke-width: 1; }
 
 /* Model elements */
 .fem-member {
@@ -65,13 +65,13 @@
 }
 
 .fem-node-snap-halo {
-  fill: rgba(217, 119, 6, 0.18);
+  fill: rgba(180, 83, 9, 0.18);
   stroke: var(--theme-accent);
   stroke-width: 1;
   pointer-events: none;
 }
 .fem-node-sel-halo {
-  fill: rgba(217, 119, 6, 0.35);
+  fill: rgba(180, 83, 9, 0.35);
   stroke: var(--theme-accent);
   stroke-width: 1.5;
   pointer-events: none;
@@ -97,7 +97,7 @@
   fill: var(--theme-text);
 }
 .fem-support {
-  fill: rgba(217, 119, 6, 0.7);
+  fill: rgba(180, 83, 9, 0.7);
   stroke: var(--theme-text);
   stroke-width: 1;
 }
@@ -226,15 +226,15 @@
 /* Plates — translucent fill below beams */
 .fem-plates-layer { pointer-events: visiblePainted; }
 .fem-plate {
-  fill: rgba(217, 119, 6, 0.12);
-  stroke: rgba(217, 119, 6, 0.45);
+  fill: rgba(180, 83, 9, 0.12);
+  stroke: rgba(180, 83, 9, 0.45);
   stroke-width: 1;
   stroke-dasharray: 4 3;
   cursor: pointer;
 }
-.fem-plate:hover { fill: rgba(217, 119, 6, 0.18); }
+.fem-plate:hover { fill: rgba(180, 83, 9, 0.18); }
 .fem-plate.selected {
-  fill: rgba(217, 119, 6, 0.22);
+  fill: rgba(180, 83, 9, 0.22);
   stroke: var(--theme-accent);
   stroke-width: 2;
   stroke-dasharray: none;
@@ -242,12 +242,12 @@
 /* Openingen in een plaat: de omtrek van het gat (het vlak zelf is uitgespaard via evenodd) */
 .fem-plate-opening {
   fill: none;
-  stroke: rgba(217, 119, 6, 0.7);
+  stroke: rgba(180, 83, 9, 0.7);
   stroke-width: 1.2;
 }
 /* Opening in aanbouw (slepen met het openinggereedschap) */
 .fem-opening-preview {
-  fill: rgba(217, 119, 6, 0.08);
+  fill: rgba(180, 83, 9, 0.08);
   stroke: var(--theme-accent);
   stroke-width: 1.5;
   stroke-dasharray: 5 3;
@@ -369,7 +369,7 @@
 }
 .fem-hud-mono { font-family: "JetBrains Mono", monospace; }
 .fem-hud-muted { color: var(--theme-text-secondary); }
-.fem-hud-strong { font-weight: 600; color: var(--theme-accent); }
+.fem-hud-strong { font-weight: 600; color: var(--theme-accent-tint, var(--theme-accent)); }
 
 .fem-hud-btn {
   display: inline-flex;
@@ -384,7 +384,7 @@
   font: inherit;
 }
 .fem-hud-btn:hover {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   background: var(--theme-hover);
 }
 .fem-hud-btn.active {
@@ -405,13 +405,13 @@
 .fem-diagram-line { stroke-width: 1.5; fill: none; }
 /* M (buigend moment) — blauw */
 .fem-diagram-M.fem-diagram-fill { fill: #2563eb; }
-.fem-diagram-M.fem-diagram-line { stroke: #1d4ed8; }
+.fem-diagram-M.fem-diagram-line { stroke: #B45309; }
 /* V (dwarskracht) — groen */
 .fem-diagram-V.fem-diagram-fill { fill: #10b981; }
 .fem-diagram-V.fem-diagram-line { stroke: #047857; }
 /* N (normaalkracht) — oranje */
-.fem-diagram-N.fem-diagram-fill { fill: #f59e0b; }
-.fem-diagram-N.fem-diagram-line { stroke: #d97706; }
+.fem-diagram-N.fem-diagram-fill { fill: #FF9F1C; }
+.fem-diagram-N.fem-diagram-line { stroke: #B45309; }
 /* Snedetekens: het afschuifteken in de V-lijn en het buigteken in de M-lijn.
    Ze horen bij hun eigen diagram, dus ze krijgen de kleur van de DIAGRAMLIJN
    (niet van het lichtere vlak) — hetzelfde patroon als de waarde-labels.
@@ -423,7 +423,7 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.fem-diagram-M.fem-diagram-teken { stroke: #1d4ed8; }
+.fem-diagram-M.fem-diagram-teken { stroke: #B45309; }
 .fem-diagram-V.fem-diagram-teken { stroke: #047857; }
 /* θ (hoekverdraaiing) — paars; vervormingsgrootheid, dus bewust een andere
    kleurfamilie dan de drie snedekrachten hierboven. */
@@ -493,9 +493,9 @@
   font: 600 12px/1 "JetBrains Mono", monospace;
   fill: var(--theme-accent);
 }
-.fem-diagram-value.fem-diagram-M { fill: #1d4ed8; }
+.fem-diagram-value.fem-diagram-M { fill: #B45309; }
 .fem-diagram-value.fem-diagram-V { fill: #047857; }
-.fem-diagram-value.fem-diagram-N { fill: #d97706; }
+.fem-diagram-value.fem-diagram-N { fill: #B45309; }
 .fem-diagram-value.fem-diagram-R { fill: #6d28d9; }
 .fem-diagram-value.fem-diagram-EI { fill: #0f766e; }
 /* Referentiewaarde-label bij de gestreepte EI₀-lijn: zelfde kleur, lichter,
@@ -772,7 +772,7 @@
 }
 .fem-context-menu button:hover {
   background: rgba(255, 176, 0, 0.10);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 /* ── Scharnierbolletje op de staaf ───────────────────────────────────── */

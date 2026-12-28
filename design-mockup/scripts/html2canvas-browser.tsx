@@ -21,7 +21,7 @@ function bouwPagina() {
     .mix-achtergrond { background: color-mix(in srgb, #d97706 60%, transparent); width: 40px; height: 20px; }
     .mix-rand { border: 2px solid color-mix(in srgb, #16a34a 50%, white); width: 40px; height: 20px; }
     .mix-schaduw { box-shadow: 0 0 4px color-mix(in srgb, black 30%, transparent); width: 40px; height: 20px; }
-    .mix-vlak { fill: color-mix(in srgb, #36363e 6%, #fafaf9); }
+    .mix-vlak { fill: color-mix(in srgb, #1C1917 6%, #FAF4EA); }
     .mix-tekst { color: color-mix(in srgb, #d97706 70%, black); }`;
   document.head.appendChild(stijl);
   // Zoals de app: scripts in de head, vóór de inhoud. html2canvas kloont ze niet.

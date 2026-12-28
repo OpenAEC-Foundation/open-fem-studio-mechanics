@@ -1,13 +1,13 @@
-.frame3d-report-shell { height:100%; overflow:auto; background:#e5e7eb; color:#172033; padding:18px; box-sizing:border-box; }
+.frame3d-report-shell { height:100%; overflow:auto; background:#F7EEDF; color:#172033; padding:18px; box-sizing:border-box; }
 .frame3d-report-toolbar { position:sticky; top:-18px; z-index:3; margin:-18px -18px 18px; padding:10px 18px; display:flex; justify-content:space-between; align-items:center; background:#fff; border-bottom:1px solid #cbd5e1; }
-.frame3d-report-toolbar button { border:0; border-radius:4px; padding:7px 13px; background:#d97706; color:#fff; font-weight:650; cursor:pointer; }
+.frame3d-report-toolbar button { border:0; border-radius:4px; padding:7px 13px; background:#F08C0A; color: var(--theme-accent-text, #1C1917); font-weight:650; cursor:pointer; }
 .frame3d-report-page { width:min(190mm, calc(100% - 16px)); min-height:267mm; margin:0 auto; padding:16mm 17mm; box-sizing:border-box; background:white; box-shadow:0 5px 22px #0002; font:10pt/1.42 "Segoe UI",Arial,sans-serif; }
-.frame3d-report-page header { display:flex; justify-content:space-between; gap:24px; padding-bottom:9mm; border-bottom:2px solid #d97706; }
+.frame3d-report-page header { display:flex; justify-content:space-between; gap:24px; padding-bottom:9mm; border-bottom:2px solid #F08C0A; }
 .frame3d-report-page h1 { margin:1mm 0; font-size:22pt; color:#111827; }
-.frame3d-report-page h2 { margin:7mm 0 2.5mm; padding-bottom:1.3mm; border-bottom:1px solid #cbd5e1; font-size:13pt; color:#1f2937; }
+.frame3d-report-page h2 { margin:7mm 0 2.5mm; padding-bottom:1.3mm; border-bottom:1px solid #cbd5e1; font-size:13pt; color:#1C1917; }
 .frame3d-report-page h3 { margin:4mm 0 2mm; font-size:10.5pt; }
 .frame3d-report-page p { margin:1.5mm 0; }
-.frame3d-report-kicker { margin:0!important; color:#d97706; font-weight:750; letter-spacing:.08em; text-transform:uppercase; }
+.frame3d-report-kicker { margin:0!important; color:#B45309; font-weight:750; letter-spacing:.08em; text-transform:uppercase; }
 .frame3d-report-page dl { min-width:58mm; margin:0; font-size:9pt; }
 .frame3d-report-page dl div { display:grid; grid-template-columns:18mm 1fr; gap:3mm; padding:1mm 0; }
 .frame3d-report-page dt { color:#64748b; }.frame3d-report-page dd { margin:0; font-weight:600; }

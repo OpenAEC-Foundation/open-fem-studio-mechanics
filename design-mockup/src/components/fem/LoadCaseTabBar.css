@@ -67,7 +67,7 @@
 .lc-tab-scroll:hover:not(:disabled),
 .lc-tab-lijst:hover,
 .lc-tab-lijst.open {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   background: var(--theme-hover);
 }
 .lc-tab-scroll:disabled {
@@ -118,7 +118,7 @@
   outline: none;
 }
 .lc-tab-lijst-item[aria-checked="true"] {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font-weight: 600;
 }
 .lc-tab-lijst-item .lc-tab-type { flex-shrink: 0; }
@@ -179,11 +179,11 @@
 }
 .lc-tab.active .lc-tab-type { background: var(--theme-accent); color: var(--theme-accent-text); }
 /* Type colour tags */
-.lc-tab-type-dead  { background: #6b7280; color: white; }   /* G — grijs */
+.lc-tab-type-dead  { background: #5C534B; color: white; }   /* G — grijs */
 .lc-tab-type-live  { background: #2563eb; color: white; }   /* Q — blauw */
 .lc-tab-type-snow  { background: #06b6d4; color: #111827; } /* S — cyaan */
 .lc-tab-type-wind  { background: #10b981; color: #111827; } /* W — groen */
-.lc-tab-type-other { background: #f59e0b; color: #111827; } /* — oranje */
+.lc-tab-type-other { background: #FF9F1C; color: #111827; } /* — oranje */
 .lc-tab-type-model { background: var(--theme-text-secondary); color: var(--theme-bg); }
 .lc-tab-model.active .lc-tab-type-model { background: var(--theme-accent); color: var(--theme-accent-text, white); }
 /* Model-tab sluit direct aan op het eerste belastinggeval (geen prefix of
@@ -193,11 +193,11 @@
 }
 
 /* Resultaten-tab — eigen accent (amber/oranje) en spacing-divider links. */
-.lc-tab-type-results { background: #f59e0b; color: #111827; }
+.lc-tab-type-results { background: #FF9F1C; color: #111827; }
 .lc-tab-results {
   margin-left: 8px;
 }
-.lc-tab-results.active .lc-tab-type-results { background: #f59e0b; color: #111827; }
+.lc-tab-results.active .lc-tab-type-results { background: #FF9F1C; color: #111827; }
 
 .lc-tab-name {
   font-weight: inherit;
@@ -237,7 +237,7 @@
   border: 1px solid var(--theme-accent);
   border-radius: 3px;
   background: transparent;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font: 500 11px/1.4 "Inter", system-ui, sans-serif;
   cursor: pointer;
   flex-shrink: 0;
@@ -262,7 +262,7 @@
   cursor: pointer;
   flex-shrink: 0;
 }
-.lc-tab-add:hover { color: var(--theme-accent); background: var(--theme-hover); }
+.lc-tab-add:hover { color: var(--theme-accent-tint, var(--theme-accent)); background: var(--theme-hover); }
 
 .lc-tab-add-form {
   display: inline-flex;
@@ -302,7 +302,7 @@
   border-left: 1px solid var(--theme-border-subtle);
 }
 .lc-tab-toggle:hover { color: var(--theme-text); background: var(--theme-hover); }
-.lc-tab-toggle.active { color: var(--theme-accent); }
+.lc-tab-toggle.active { color: var(--theme-accent-tint, var(--theme-accent)); }
 .lc-tab-toggle input[type="checkbox"] {
   width: 12px;
   height: 12px;

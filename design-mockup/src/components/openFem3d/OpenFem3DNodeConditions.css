@@ -46,7 +46,7 @@
 .open-fem3d-nc-presets button.active {
   border-color: var(--theme-accent);
   background: var(--theme-accent-soft, var(--theme-hover));
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font-weight: 600;
 }
 .open-fem3d-nc-presets button:focus-visible,
@@ -106,7 +106,7 @@
 }
 .open-fem3d-nc-primary { border: 1px solid var(--theme-accent); background: var(--theme-accent); color: var(--theme-accent-text, #fff); }
 .open-fem3d-nc-primary:hover { filter: brightness(1.06); }
-.open-fem3d-nc-secondary { border: 1px solid var(--theme-border); background: var(--theme-bg-lighter); color: var(--theme-accent); }
+.open-fem3d-nc-secondary { border: 1px solid var(--theme-border); background: var(--theme-bg-lighter); color: var(--theme-accent-tint, var(--theme-accent)); }
 .open-fem3d-nc-secondary:hover { border-color: var(--theme-accent); }
 .open-fem3d-conditions > .fem-prop-section .open-fem3d-error {
   margin: 6px 10px 0;

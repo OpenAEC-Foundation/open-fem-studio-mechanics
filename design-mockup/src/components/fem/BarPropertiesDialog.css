@@ -54,7 +54,7 @@
 }
 .bar-props-close:hover {
   background: var(--theme-hover);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 /* Tabs */
@@ -76,11 +76,11 @@
   cursor: pointer;
 }
 .bar-props-tab.active {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   border-bottom-color: var(--theme-accent);
 }
 .bar-props-tab:hover:not(.active) {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   background: var(--theme-hover);
 }
 
@@ -100,7 +100,7 @@
   font: 600 10.5px/1 "Inter", system-ui, sans-serif;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--theme-accent-tint, var(--theme-accent));
+  color: var(--theme-accent-tint);
   background: var(--theme-bg-lighter);
 }
 
@@ -248,7 +248,7 @@
 
 /* Stipje in de titel: er staat iets in de dialoog dat nog op OK wacht. */
 .bar-props-dirty {
-  color: var(--accent, #e8730c);
+  color: var(--theme-accent-tint, var(--accent, #e8730c));
   font-size: 12px;
   vertical-align: middle;
 }
@@ -257,6 +257,6 @@
 .bar-props-dirty-hint {
   margin-right: auto;
   font-size: 11px;
-  color: var(--accent, #e8730c);
+  color: var(--theme-accent-tint, var(--accent, #e8730c));
   align-self: center;
 }

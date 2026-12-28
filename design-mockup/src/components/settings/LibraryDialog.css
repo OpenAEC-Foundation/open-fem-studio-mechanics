@@ -48,7 +48,7 @@
 }
 .library-tab:hover { color: var(--theme-text); background: var(--theme-hover); }
 .library-tab.active {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   background: var(--theme-bg);
   font-weight: 600;
 }

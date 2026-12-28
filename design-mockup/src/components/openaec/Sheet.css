@@ -29,7 +29,7 @@
   font: 600 12px/1 "Inter", system-ui, sans-serif;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 .oa-sheet-close {
   background: transparent;
@@ -40,7 +40,7 @@
   padding: 0 4px;
   line-height: 1;
 }
-.oa-sheet-close:hover { color: var(--theme-accent); }
+.oa-sheet-close:hover { color: var(--theme-accent-tint, var(--theme-accent)); }
 .oa-sheet-body {
   flex: 1;
   overflow-y: auto;
@@ -120,14 +120,14 @@
   line-height: 1;
   cursor: pointer;
 }
-.oa-grid-x-btn:hover { border-color: var(--theme-accent); color: var(--theme-accent); }
+.oa-grid-x-btn:hover { border-color: var(--theme-accent); color: var(--theme-accent-tint, var(--theme-accent)); }
 .oa-grid-add-btn {
   margin-top: 4px;
   align-self: flex-start;
   background: transparent;
   border: 1px dashed var(--theme-border);
   border-radius: 3px;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   padding: 4px 10px;
   font: 500 11px/1.2 "Inter", system-ui, sans-serif;
   cursor: pointer;

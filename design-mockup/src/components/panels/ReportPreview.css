@@ -151,7 +151,7 @@
 }
 
 .report-section-link:hover:not(:disabled) {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   text-decoration: underline;
 }
 
@@ -207,7 +207,7 @@
 
 .report-reset-btn:hover {
   border-color: var(--theme-accent);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   background: var(--theme-hover);
 }
 
@@ -253,7 +253,7 @@
 
 .report-type-knop:hover {
   border-color: var(--theme-accent);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .report-type-knop.is-actief {
@@ -289,7 +289,7 @@
   padding: 0;
   font-family: inherit;
   font-size: 11px;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   cursor: pointer;
 }
 

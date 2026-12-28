@@ -6,7 +6,7 @@
 .ext-manager-title {
   font-size: 18px;
   font-weight: 600;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   margin: 0 0 16px;
 }
 
@@ -43,11 +43,11 @@
 }
 
 .ext-tab:hover {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .ext-tab.active {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   border-bottom-color: var(--theme-accent);
 }
 
@@ -89,7 +89,7 @@
 .ext-upload-btn:hover {
   background: var(--theme-btn-secondary-hover-bg);
   border-color: var(--theme-accent);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .ext-list {
@@ -213,7 +213,7 @@
 .ext-installed-badge {
   font-size: 10px;
   font-weight: 600;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   padding: 2px 8px;
   border: 1px solid var(--theme-accent);
   border-radius: 3px;

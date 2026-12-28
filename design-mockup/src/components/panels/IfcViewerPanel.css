@@ -36,7 +36,7 @@
 .ifc-viewer-label {
   font-size: 11px;
   font-weight: 700;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   letter-spacing: 0.3px;
 }
 
@@ -67,7 +67,7 @@
 .ifc-viewer-actions button:hover {
   background: var(--theme-hover);
   border-color: var(--theme-accent);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .ifc-viewer-code {

@@ -115,7 +115,7 @@
 }
 
 .report-detach-btn:hover {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   border-color: var(--theme-accent);
 }
 
@@ -126,7 +126,7 @@
   padding: 6px 12px;
   background: #fef3c7;
   color: #92400e;
-  border-bottom: 1px solid #f59e0b;
+  border-bottom: 1px solid #FF9F1C;
   font-size: 12px;
   font-weight: 600;
 }

@@ -394,7 +394,7 @@ export function PlattegrondSchema({
       </defs>
       {/* Randzone e/4 aan beide kopgevels (zone F op het dak, A op de gevel) */}
       {eRand > 0 && (
-        <g className="wgd-randzone" fill="var(--theme-accent, #d97706)" opacity="0.12">
+        <g className="wgd-randzone" fill="var(--theme-accent, #F08C0A)" opacity="0.12">
           <rect x={x0} y={y0} width={eRand * schaal} height={hPx} />
           <rect x={x0 + wPx - eRand * schaal} y={y0} width={eRand * schaal} height={hPx} />
         </g>
@@ -411,7 +411,7 @@ export function PlattegrondSchema({
       {spanten.map((y) => (
         <line key={y} x1={sx(y)} y1={y0} x2={sx(y)} y2={y0 + hPx} stroke="var(--theme-text-faint, #999)" strokeWidth="0.8" className="wgd-spant" />
       ))}
-      <line x1={sx(ditSpant)} y1={y0 - 4} x2={sx(ditSpant)} y2={y0 + hPx + 4} stroke="var(--theme-accent, #d97706)" strokeWidth="3" strokeLinecap="round" className="wgd-dit-spant">
+      <line x1={sx(ditSpant)} y1={y0 - 4} x2={sx(ditSpant)} y2={y0 + hPx + 4} stroke="var(--theme-accent, #F08C0A)" strokeWidth="3" strokeLinecap="round" className="wgd-dit-spant">
         <title>{positie === "kopgevelspant" ? t("wind.positionGable") : t("wind.schema.innerFrameAt", { unit: lengthUnit, afstand: maat(ditSpant, 1) })}</title>
       </line>
       {/* Windrichtingen: links/rechts in het vlak van het spant (van onder en boven in de plattegrond), haaks langs de lengte */}
@@ -428,7 +428,7 @@ export function PlattegrondSchema({
         <text x={x0 + wPx / 2} y={y0 + hPx + 18} textAnchor="middle">{t("wind.schema.planDims", { unit: lengthUnit, b: maat(b, 1), hoh: maat(hoh_m, 2) })}</text>
         <text x={x0 + wPx + 6} y={y0 + hPx / 2 + 3}>{`d = ${maat(d, 1)} ${lengthUnit}`}</text>
         {positie === "tussenspant" && (
-          <text x={sx(ditSpant)} y={y0 - 8} textAnchor="middle" fill="var(--theme-accent, #d97706)">{`${maat(ditSpant, 1)} ${lengthUnit}`}</text>
+          <text x={sx(ditSpant)} y={y0 - 8} textAnchor="middle" fill="var(--theme-accent, #F08C0A)">{`${maat(ditSpant, 1)} ${lengthUnit}`}</text>
         )}
       </g>
     </svg>

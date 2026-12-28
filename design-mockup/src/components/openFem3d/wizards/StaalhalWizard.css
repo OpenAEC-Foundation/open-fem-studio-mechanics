@@ -50,13 +50,13 @@
 .shw-voorbeeld-kop { font-size: 11px; opacity: 0.8; }
 .shw-svg { width: 100%; height: auto; background: var(--theme-dialog-bg); border: 1px solid var(--theme-dialog-border); }
 .shw-svg .shw-staal { stroke: var(--theme-accent); stroke-width: 1.6; fill: none; }
-.shw-svg .shw-beton { stroke: var(--theme-text-secondary, #6b7280); stroke-width: 3; fill: none; }
+.shw-svg .shw-beton { stroke: var(--theme-text-secondary, #5C534B); stroke-width: 3; fill: none; }
 .shw-svg .shw-rand { stroke: var(--theme-dialog-content-text); stroke-width: 1; }
 .shw-svg .shw-peil { stroke: var(--theme-dialog-border); stroke-width: 1; stroke-dasharray: 4 3; }
-.shw-svg .shw-rooster { fill: none; stroke: var(--theme-text-secondary, #6b7280); stroke-width: 1; stroke-dasharray: 5 3; }
+.shw-svg .shw-rooster { fill: none; stroke: var(--theme-text-secondary, #5C534B); stroke-width: 1; stroke-dasharray: 5 3; }
 .shw-svg .shw-verband line { stroke: var(--theme-dialog-content-text); stroke-width: 0.8; opacity: 0.7; }
 .shw-svg .shw-gording { fill: var(--theme-dialog-content-text); }
-.shw-svg .shw-paal { fill: var(--theme-text-secondary, #6b7280); }
+.shw-svg .shw-paal { fill: var(--theme-text-secondary, #5C534B); }
 .shw-svg .shw-oplegging { fill: var(--theme-dialog-content-text); }
 .shw-svg .shw-maat { fill: var(--theme-dialog-content-text); font-size: 9px; }
 .shw-aantallen { display: grid; grid-template-columns: 1fr auto; gap: 1px 10px; margin: 0; font-size: 12px; }

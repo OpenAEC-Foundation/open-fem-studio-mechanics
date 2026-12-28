@@ -17,7 +17,7 @@
   font: 600 11px/1 "Inter", system-ui, sans-serif;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   margin-bottom: 4px;
 }
 .fem-popover-row {

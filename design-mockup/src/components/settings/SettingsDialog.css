@@ -177,7 +177,7 @@
 }
 
 .settings-solver-status.unavailable {
-  background: color-mix(in srgb, #d97706 18%, transparent);
+  background: color-mix(in srgb, #F08C0A 18%, transparent);
   color: #b45309;
 }
 

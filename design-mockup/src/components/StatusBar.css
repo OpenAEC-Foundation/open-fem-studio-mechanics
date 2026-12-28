@@ -119,7 +119,7 @@
 
 /* Bedieningskanaal aan (OPENAEC_GUI_CONTROL=1): zichtbaar, niet schreeuwend. */
 .status-bediening .status-item-label {
-  color: var(--theme-accent, #d97706);
+  color: var(--theme-accent-tint, var(--theme-accent, #B45309));
   font-weight: 600;
 }
 .status-bediening-dot {
@@ -128,7 +128,7 @@
   height: 7px;
   margin-right: 5px;
   border-radius: 50%;
-  background: var(--theme-accent, #d97706);
+  background: var(--theme-accent, #F08C0A);
   animation: status-bediening-puls 1.6s ease-in-out infinite;
 }
 @keyframes status-bediening-puls {

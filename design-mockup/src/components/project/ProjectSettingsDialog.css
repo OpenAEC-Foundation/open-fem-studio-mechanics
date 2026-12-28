@@ -48,7 +48,7 @@
 }
 
 .proj-close:hover {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .proj-body {
@@ -66,7 +66,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   margin-bottom: 10px;
   padding-bottom: 4px;
   border-bottom: 1px solid var(--theme-dialog-section-border);
@@ -81,7 +81,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .proj-toggle input {
@@ -200,7 +200,7 @@
    enige geval waarin het rapport iets anders doet dan de gebruiker koos, dus
    het enige dat opvallen moet. */
 .proj-norm-overruled {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font-weight: 500;
 }
 /* Korte status over de huidige keuze (γ, K_FI, v_b,0, z₀): één grijze regel.

@@ -24,11 +24,11 @@
 }
 
 .ai-status-aan {
-  color: var(--theme-accent, #d97706);
+  color: var(--theme-accent-tint, var(--theme-accent, #B45309));
 }
 
 .ai-status-aan .ai-status-stip {
-  background: var(--theme-accent, #d97706);
+  background: var(--theme-accent, #F08C0A);
 }
 
 .ai-status-fout {
@@ -131,7 +131,7 @@
 }
 
 .ai-melding-goed {
-  border-left-color: var(--theme-accent, #d97706);
+  border-left-color: var(--theme-accent, #F08C0A);
 }
 
 .ai-melding-fout {

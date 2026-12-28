@@ -28,9 +28,9 @@
   font-size: 12px;
   cursor: pointer;
 }
-.pe-tab:hover { color: var(--theme-accent); }
+.pe-tab:hover { color: var(--theme-accent-tint, var(--theme-accent)); }
 .pe-tab.actief {
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   font-weight: 600;
   border-color: var(--theme-border-subtle);
   background: var(--theme-bg);
@@ -115,8 +115,8 @@
   line-height: 1.4;
   padding: 6px 8px;
   border-radius: 4px;
-  border: 1px solid rgba(217, 119, 6, 0.4);
-  background: var(--theme-accent-soft, rgba(217, 119, 6, 0.08));
+  border: 1px solid rgba(240, 140, 10, 0.4);
+  background: var(--theme-accent-soft, rgba(240, 140, 10, 0.08));
   color: var(--theme-text);
 }
 .pe-melding-fout {
@@ -141,7 +141,7 @@
   flex: 0 0 auto;
   font-weight: 700;
   font-size: 10px;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 .pe-melding-tekst {
   min-width: 0;
@@ -230,7 +230,7 @@
   cursor: pointer;
   white-space: nowrap;
 }
-.pe-knop:hover:not(:disabled) { border-color: var(--theme-accent); color: var(--theme-accent); }
+.pe-knop:hover:not(:disabled) { border-color: var(--theme-accent); color: var(--theme-accent-tint, var(--theme-accent)); }
 .pe-knop:disabled { opacity: 0.5; cursor: not-allowed; }
 .pe-knop-primair {
   background: var(--theme-accent);
@@ -266,7 +266,7 @@
 }
 .pe-tknop:hover:not(:disabled) {
   border-color: var(--theme-accent);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   background: var(--theme-hover, var(--theme-accent-soft));
 }
 .pe-tknop:disabled { opacity: 0.45; cursor: not-allowed; }
@@ -336,9 +336,9 @@
   cursor: pointer;
   white-space: nowrap;
 }
-.pe-doel .pe-icoon { color: var(--theme-accent); }
+.pe-doel .pe-icoon { color: var(--theme-accent-tint, var(--theme-accent)); }
 .pe-doel-naam { overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
-.pe-doel:not(:disabled):hover { border-color: var(--theme-accent); color: var(--theme-accent); }
+.pe-doel:not(:disabled):hover { border-color: var(--theme-accent); color: var(--theme-accent-tint, var(--theme-accent)); }
 /* Het hele ontwerp is geen fouttoestand: de knop is dan alleen niet nodig. */
 .pe-doel:disabled { cursor: default; }
 .pe-doel:disabled .pe-doel-naam { font-weight: 400; color: var(--theme-text-muted, var(--theme-text)); }
@@ -380,12 +380,12 @@
   white-space: nowrap;
   cursor: help;
 }
-.pe-balk-om .pe-icoon { color: var(--theme-accent); }
+.pe-balk-om .pe-icoon { color: var(--theme-accent-tint, var(--theme-accent)); }
 .pe-balk-melding {
   flex: 1 1 100px;
   min-width: 0;
   font-size: 10px;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -413,11 +413,11 @@
   font-size: 11px;
   font-family: inherit;
 }
-.pe-preset:hover { border-color: var(--theme-accent); color: var(--theme-accent); }
+.pe-preset:hover { border-color: var(--theme-accent); color: var(--theme-accent-tint, var(--theme-accent)); }
 .pe-preset-naam { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pe-miniatuur { flex: 0 0 auto; }
 .pe-miniatuur path {
-  fill: var(--theme-accent-soft, rgba(217, 119, 6, 0.12));
+  fill: var(--theme-accent-soft, rgba(180, 83, 9, 0.12));
   stroke: var(--theme-text-muted, #888);
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
@@ -446,7 +446,7 @@
   font-family: "JetBrains Mono", Consolas, monospace;
   color: var(--theme-text-faint);
 }
-.pe-schakelaar-status.pe-aan { color: var(--theme-accent); }
+.pe-schakelaar-status.pe-aan { color: var(--theme-accent-tint, var(--theme-accent)); }
 
 /* ── Tekenvlak ────────────────────────────────────────────────────────── */
 .pe-tekenvlak {
@@ -459,7 +459,7 @@
 .pe-tekenvlak .pe-raster { stroke: var(--theme-border-subtle); }
 .pe-tekenvlak .pe-raster-hoofd { stroke: var(--theme-border); }
 .pe-tekenvlak .pe-materiaal {
-  fill: var(--theme-accent-soft, rgba(217, 119, 6, 0.12));
+  fill: var(--theme-accent-soft, rgba(180, 83, 9, 0.12));
   stroke: var(--theme-text);
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
@@ -467,7 +467,7 @@
 }
 .pe-tekenvlak .pe-materiaal.pe-vast { cursor: default; }
 .pe-tekenvlak .pe-materiaal.actief {
-  fill: var(--theme-hover-strong, rgba(217, 119, 6, 0.25));
+  fill: var(--theme-hover-strong, rgba(180, 83, 9, 0.25));
   stroke: var(--theme-accent);
   stroke-width: 2;
 }
@@ -602,7 +602,7 @@
 .pe-uc-fout { color: var(--theme-danger, #b91c1c); }
 .pe-eig-tabel tr.pe-rij-actief > th,
 .pe-eig-tabel tr.pe-rij-actief > td {
-  background: var(--theme-hover, rgba(217, 119, 6, 0.12));
+  background: var(--theme-hover, rgba(240, 140, 10, 0.12));
 }
 .pe-eig-tabel tr[title] { cursor: default; }
 /* De figuur houdt haar eigen verhouding en staat daarom midden in de kolom in
@@ -664,7 +664,7 @@
   align-self: center;
   max-width: 220px;
   font-size: 10px;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;

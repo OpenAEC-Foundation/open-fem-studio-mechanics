@@ -74,14 +74,14 @@
 
 .backstage-item:hover {
   background: var(--theme-hover);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .backstage-item.active {
   background: var(--theme-hover-strong);
   border-left-color: var(--theme-accent);
   padding-left: 17px;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .backstage-item-icon {
@@ -152,7 +152,7 @@
 .bs-about-title {
   font-size: 22px;
   font-weight: 300;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   margin: 0 0 24px 0;
 }
 
@@ -185,7 +185,7 @@
 .bs-about-app-name {
   font-size: 20px;
   font-weight: 600;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   margin: 0 0 2px 0;
 }
 
@@ -219,7 +219,7 @@
 .bs-about-company-name {
   font-size: 14px;
   font-weight: 600;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   margin: 0 0 6px 0;
   display: flex;
   align-items: center;
@@ -271,7 +271,7 @@
 .bs-about-link:hover {
   background: var(--theme-hover-strong);
   border-color: var(--theme-accent);
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .bs-about-link svg {
@@ -298,7 +298,7 @@
 .bs-export-title {
   font-size: 22px;
   font-weight: 300;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
   margin: 0 0 24px 0;
 }
 
@@ -352,7 +352,7 @@
   margin: 0 0 4px 0;
   font-size: 13px;
   font-weight: 600;
-  color: var(--theme-accent);
+  color: var(--theme-accent-tint, var(--theme-accent));
 }
 
 .bs-export-card-info p {

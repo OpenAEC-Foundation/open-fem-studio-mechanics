@@ -1,7 +1,7 @@
 .open-fem3d-check-ok { color: #15803d; }
 .open-fem3d-check-not-ok { color: #b91c1c; }
 /* Niet (volledig) getoetst: neutraal, nooit de kleur van "voldoet". */
-.open-fem3d-check-na { color: var(--theme-text-secondary, #6b7280); }
+.open-fem3d-check-na { color: var(--theme-text-secondary, #5C534B); }
 .open-fem3d-check-list { display: grid; gap: 3px; margin-top: 8px; }
 .open-fem3d-check-list > div {
   display: grid;
@@ -51,7 +51,7 @@
 .fem-properties .fem-prop-section-title {
   padding: 4px 10px;
   background: var(--theme-bg-lighter);
-  color: var(--theme-accent-tint, var(--theme-accent));
+  color: var(--theme-accent-tint);
   font: 600 10.5px/1 "Inter", system-ui, sans-serif;
   letter-spacing: 0.06em;
   text-transform: uppercase;
